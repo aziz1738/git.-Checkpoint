@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Restaurant Reservation</title>
+  </head>
+
+  <body>
+    <h1>Delicious Restaurant</h1>
+    <p>Reserve your table online</p>
+
+    <!-- Restaurant Picture -->
+    <img
+      src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4"
+      width="500"
+      alt="Restaurant"
+    />
+
+    <h2>Reservation Form</h2>
+
+    <form>
+      <label>Full Name:</label><br />
+      <input type="text" name="name" required /><br /><br />
+
+      <label>Email:</label><br />
+      <input type="email" name="email" required /><br /><br />
+
+      <label>Phone Number:</label><br />
+      <input type="tel" name="phone" required /><br /><br />
+
+      <label>Reservation Date:</label><br />
+      <input type="date" name="date" required /><br /><br />
+
+      <label>Reservation Time:</label><br />
+      <input type="time" name="time" required /><br /><br />
+
+      <label>Number of Guests:</label><br />
+      <select name="guests">
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5</option>
+        <option>6</option>
+        <option>more</option>
+      </select>
+
+      <br /><br />
+
+      <label>Special Request:</label><br />
+      <textarea name="message" rows="4" cols="30"></textarea>
+
+      <br /><br />
+
+      <button type="submit">Reserve Table</button>
+
+      <br /><br />
+      <a href="index.html">Back to Home Page</a>
+    </form>
+  </body>
+</html>
